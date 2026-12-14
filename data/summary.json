@@ -1,0 +1,17 @@
+{
+  "raw_rows": 541909,
+  "raw_invoices": 25900,
+  "first_invoice": "2010-12-01 08:26:00",
+  "last_invoice": "2011-12-09 12:50:00",
+  "cancellation_rows": 9288,
+  "sales_rows": 530104,
+  "sales_rows_with_customer": 397884,
+  "rows_without_customer": 135080,
+  "customers": 4338,
+  "invoices": 18532,
+  "revenue": 8911407.9,
+  "revenue_all_sales": 10666684.54,
+  "returns_value": -896812.49,
+  "countries": 37,
+  "uk_share": 0.8201
+}
